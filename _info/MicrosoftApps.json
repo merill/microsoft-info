@@ -25908,6 +25908,36 @@
     "Source": "EntraDocs"
   },
   {
+    "AppId": "1eeacc2b-ec4a-4b1e-977a-2b5fef2131c6",
+    "AppDisplayName": "Azure AKS Compute Sandbox Groups",
+    "AppOwnerOrganizationId": "",
+    "Source": "EntraDocs"
+  },
+  {
+    "AppId": "0736f41a-0425-4b46-bdb5-1563eff02385",
+    "AppDisplayName": "Azure Machine Learning resource provider",
+    "AppOwnerOrganizationId": "",
+    "Source": "EntraDocs"
+  },
+  {
+    "AppId": "2a72489c-aab2-4b65-b93a-a91edccf33b8",
+    "AppDisplayName": "Azure DevOps MCP",
+    "AppOwnerOrganizationId": "",
+    "Source": "EntraDocs"
+  },
+  {
+    "AppId": "6f2d169c-08f3-4a4c-a982-bcaf2d038c45",
+    "AppDisplayName": "Azure Managed Grafana sign-in app",
+    "AppOwnerOrganizationId": "",
+    "Source": "EntraDocs"
+  },
+  {
+    "AppId": "847bd4c1-7486-4241-a783-f9bda69241c1",
+    "AppDisplayName": "CloudNativeTesting",
+    "AppOwnerOrganizationId": "",
+    "Source": "EntraDocs"
+  },
+  {
     "AppId": "04436913-cf0d-4d2a-9cc6-2ffe7f1d3d1c",
     "AppDisplayName": "Windows Notification Service [Community Contributed]",
     "AppOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a",
