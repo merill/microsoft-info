@@ -951,8 +951,80 @@
     "AllowedMemberTypes": [
       "Application"
     ],
-    "Description": "Allows the app to read all security automation rules and runs, without a signed-in user.",
-    "DisplayName": "Read all security automation rules and runs",
+    "Description": "Allows the app to read all security automation integrations without a signed-in user.",
+    "DisplayName": "Read all security automation integrations",
+    "Id": "5f1239d7-9be2-4dcb-ac48-74f076c9dd93",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "AutomationIntegrations.Read.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
+    "Description": "Allows the app to read, create, update, and delete all security automation integrations without a signed-in user.",
+    "DisplayName": "Read and write all security automation integrations",
+    "Id": "5ed0170d-8ae2-43f6-a16e-fbc0fd016d17",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "AutomationIntegrations.ReadWrite.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
+    "Description": "Allows the app to list security playbooks and read generated playbook content, including scripts, tests, and documentation, without a signed-in user.",
+    "DisplayName": "Read all security playbooks",
+    "Id": "8012c0bf-6eef-49e9-b0a1-1b81d5c9e4af",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "AutomationPlaybooks.Read.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
+    "Description": "Allows the app to read all security playbook executions without a signed-in user.",
+    "DisplayName": "Read all security playbook executions",
+    "Id": "87d89551-9fa8-4d45-a8b3-14fbea15e92b",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "AutomationPlaybooks.ReadExecutions.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
+    "Description": "Allows the app to list security playbooks and read, create, update, and delete generated playbooks without a signed-in user.",
+    "DisplayName": "Read and write all security playbooks",
+    "Id": "4aef8a20-4652-4d8d-8e04-7b24a298ad65",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "AutomationPlaybooks.ReadWrite.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
+    "Description": "Allows the app to create and read all security playbook executions without a signed-in user.",
+    "DisplayName": "Create and read all security playbook executions",
+    "Id": "e5b6e2ad-52f5-4c7b-8adf-44cc872ef2e1",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "AutomationPlaybooks.ReadWriteExecutions.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
+    "Description": "Allows the app to read all security automation rules, without a signed-in user.",
+    "DisplayName": "Read all security automation rules",
     "Id": "d80433ba-c09b-4b88-a6bf-1082396453c1",
     "IsEnabled": true,
     "Origin": "Application",
@@ -963,7 +1035,7 @@
     "AllowedMemberTypes": [
       "Application"
     ],
-    "Description": "Allows the app to read and write all security automation rules, and read their runs, without a signed-in user.",
+    "Description": "Allows the app to read and write all security automation rules, without a signed-in user.",
     "DisplayName": "Read and write all security automation rules",
     "Id": "7204d4f0-1c22-42ce-adf2-a9f29db01c68",
     "IsEnabled": true,
@@ -2091,7 +2163,7 @@
     "AllowedMemberTypes": [
       "Application"
     ],
-    "Description": "Allows the app to read, create, update, and delete Copilot spending policies without a signed-in user. It can set the initial audience, read and change alert recipients, and select a billing method. New or changed policies may take effect immediately and restrict user spending. The app can also see who created and last modified each policy.",
+    "Description": "Allows the app to read, create, and update Copilot spending policies without a signed-in user. It can manage alert settings and recipients, set the initial audience, and select a billing method. New or changed policies may take effect immediately and restrict user spending. The app can also see who created and last modified each policy. Deleting a policy requires a signed-in administrator.",
     "DisplayName": "Read and write Copilot spending policies",
     "Id": "14b35599-28a4-4a40-bc65-7cdca3d4e141",
     "IsEnabled": true,
@@ -2115,7 +2187,19 @@
     "AllowedMemberTypes": [
       "Application"
     ],
-    "Description": "Allows the app to read all organizational Copilot cost management data without a signed-in user, including any user's credit balance, per-user rankings and itemized usage, usage by security group, spending policies, their configuration and assignments, and the identities of policy creators, modifiers, and alert recipients. This is the broadest Copilot cost management read permission.",
+    "Description": "Allows the app to read organizational Copilot cost data without a signed-in user: any named user's credit balance, per-user consumption rankings, usage by security group, and raw per-user consumption by service or activity session. This exposes users' consumption, group identifiers, native session identifiers when available, and first and last activity timestamps.",
+    "DisplayName": "Read Copilot cost data for all users and groups",
+    "Id": "1e10acef-60ab-47bf-bf88-7fd8d39f7faa",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "CopilotCostManagement-UserData.Read.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
+    "Description": "Allows the app to read all organizational Copilot cost data without a signed-in user: tenant and user credit balances, service and funding-class reports, per-user rankings, raw usage by service or session, native session IDs when available, first and last activity timestamps, security-group usage, spending policies, configuration, assignments, and creator, modifier and alert-recipient identities.",
     "DisplayName": "Read all Copilot cost management data",
     "Id": "f033faa1-6d51-46ba-824a-ad86f514eed1",
     "IsEnabled": true,
@@ -2913,6 +2997,18 @@
     "IsEnabled": true,
     "Origin": "Application",
     "Value": "Domain.ReadWrite.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
+    "Description": "Allows the app to read dynamic permission detections and their remediation history across all catalogs in the organization, without a signed-in user. Does not allow configuration changes, remediation execution, or access to orchestration sessions, requests, or assignments.",
+    "DisplayName": "Read all dynamic permission detections and remediation history",
+    "Id": "3d67268e-b577-45f4-8feb-347a5ca24a37",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "DynamicPermissions.Read.DetectionAndRemediation",
     "AdditionalProperties": {}
   },
   {
@@ -4359,6 +4455,30 @@
     "AllowedMemberTypes": [
       "Application"
     ],
+    "Description": "Allows the app to read identity lifecycle policies for external guests in the organization, without a signed-in user.",
+    "DisplayName": "Read identity lifecycle policies for external guests",
+    "Id": "b5847c52-61b1-4d49-af78-317c35c0312b",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "LifecyclePolicies-Guests.Read.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
+    "Description": "Allows the app to create, update, and delete identity lifecycle policies for external guests in the organization, without a signed-in user.",
+    "DisplayName": "Read and write identity lifecycle policies for external guests",
+    "Id": "c1f593ee-95ab-4ff0-9112-476cc8105f6d",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "LifecyclePolicies-Guests.ReadWrite.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
     "Description": "Allows the app to read all Lifecycle workflows custom task extensions without a signed-in user.",
     "DisplayName": "Read all Lifecycle workflows custom task extensionss",
     "Id": "2cb19e7d-9012-40bf-9a22-69fc776af8b0",
@@ -5343,24 +5463,24 @@
     "AllowedMemberTypes": [
       "Application"
     ],
-    "Description": "Allows the app to read your organization's feature toggle policy without a signed-in user.",
-    "DisplayName": "Read feature toggle policy",
-    "Id": "e40cb444-6d43-4ec1-812c-7d2558b795a1",
-    "IsEnabled": true,
-    "Origin": "Application",
-    "Value": "Policy.Read.AuthFeatureToggle",
-    "AdditionalProperties": {}
-  },
-  {
-    "AllowedMemberTypes": [
-      "Application"
-    ],
     "Description": "Allows the app to read all authentication method policies for the tenant, without a signed-in user. ",
     "DisplayName": "Read authentication method policies",
     "Id": "8e3bc81b-d2f3-4b7b-838c-32c88218d2f0",
     "IsEnabled": true,
     "Origin": "Application",
     "Value": "Policy.Read.AuthenticationMethod",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
+    "Description": "Allows the app to read your organization's feature toggle policy without a signed-in user.",
+    "DisplayName": "Read feature toggle policy",
+    "Id": "e40cb444-6d43-4ec1-812c-7d2558b795a1",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "Policy.Read.AuthFeatureToggle",
     "AdditionalProperties": {}
   },
   {
@@ -5487,18 +5607,6 @@
     "AllowedMemberTypes": [
       "Application"
     ],
-    "Description": "Allows the app to read and update your organization's feature toggle policy without a signed-in user.",
-    "DisplayName": "Read and write feature toggle policy",
-    "Id": "8001e13e-118d-41c3-b49b-23d85b97ce96",
-    "IsEnabled": true,
-    "Origin": "Application",
-    "Value": "Policy.ReadWrite.AuthFeatureToggle",
-    "AdditionalProperties": {}
-  },
-  {
-    "AllowedMemberTypes": [
-      "Application"
-    ],
     "Description": "Allows the app to read and write all authentication flow policies for the tenant, without a signed-in user.",
     "DisplayName": "Read and write authentication flow policies",
     "Id": "25f85f3c-f66c-4205-8cd5-de92dd7f0cec",
@@ -5517,6 +5625,18 @@
     "IsEnabled": true,
     "Origin": "Application",
     "Value": "Policy.ReadWrite.AuthenticationMethod",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
+    "Description": "Allows the app to read and update your organization's feature toggle policy without a signed-in user.",
+    "DisplayName": "Read and write feature toggle policy",
+    "Id": "8001e13e-118d-41c3-b49b-23d85b97ce96",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "Policy.ReadWrite.AuthFeatureToggle",
     "AdditionalProperties": {}
   },
   {
@@ -6357,6 +6477,18 @@
     "IsEnabled": true,
     "Origin": "Application",
     "Value": "ResourcePolicyEvaluation.Read.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
+    "Description": "Allows the app to read and query Entra Resource Policy evaluation audit events for your organization, without a signed-in user.",
+    "DisplayName": "Read all resource policy evaluation events",
+    "Id": "80e08075-4d97-48e8-a02b-4364b3266255",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "ResourcePolicyEvaluationEvent.Read.All",
     "AdditionalProperties": {}
   },
   {
@@ -8439,8 +8571,8 @@
     "AllowedMemberTypes": [
       "Application"
     ],
-    "Description": "Allows the app to run hunting queries and read shared saved hunting queries, without a signed-in user.",
-    "DisplayName": "Run hunting queries and read shared saved hunting queries",
+    "Description": "Allows the app to run hunting queries and read hunting schema tables, shared saved hunting queries, and built-in and shared saved hunting functions, without a signed-in user.",
+    "DisplayName": "Run hunting queries and read schemas, shared queries, and functions",
     "Id": "dd98c7f5-2d42-42d3-a0e4-633161547251",
     "IsEnabled": true,
     "Origin": "Application",
@@ -8451,8 +8583,8 @@
     "AllowedMemberTypes": [
       "Application"
     ],
-    "Description": "Allows the app to run hunting queries and to read and write hunting functions, without a signed-in user.",
-    "DisplayName": "Run hunting queries and manage all hunting functions",
+    "Description": "Allows the app to run hunting queries and to read and write shared hunting functions, without a signed-in user.",
+    "DisplayName": "Run hunting queries and manage shared hunting functions",
     "Id": "6e251752-0d87-4158-b87b-b60e768fa657",
     "IsEnabled": true,
     "Origin": "Application",

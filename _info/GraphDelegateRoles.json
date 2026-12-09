@@ -972,25 +972,97 @@
     "AdditionalProperties": {}
   },
   {
-    "AdminConsentDescription": "Allows the app to read all security automation rules and runs, on behalf of the signed-in user.",
-    "AdminConsentDisplayName": "Read all security automation rules and runs",
+    "AdminConsentDescription": "Allows the app to read all security automation integrations on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Read all security automation integrations",
+    "Id": "850bd696-215d-4432-900e-cab9496ce6b5",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to read security automation integrations that you have access to.",
+    "UserConsentDisplayName": "Read all security automation integrations",
+    "Value": "AutomationIntegrations.Read.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "Allows the app to read, create, update, and delete all security automation integrations on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Read and write all security automation integrations",
+    "Id": "7d1a60e9-b608-400d-b8f2-65a95438e96c",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to read, create, update, and delete security automation integrations that you have access to.",
+    "UserConsentDisplayName": "Read and write all security automation integrations",
+    "Value": "AutomationIntegrations.ReadWrite.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "Allows the app to list security playbooks and read generated playbook content, including scripts, tests, and documentation, on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Read all security playbooks",
+    "Id": "cd3a6f00-4fd3-48cf-b34f-062544061c82",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to list security playbooks and read generated playbook content that you have access to.",
+    "UserConsentDisplayName": "Read all security playbooks",
+    "Value": "AutomationPlaybooks.Read.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "Allows the app to read all security playbook executions on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Read all security playbook executions",
+    "Id": "4bbc32e8-2681-4b09-aabe-2216d0f4208f",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to read security playbook executions that you have access to.",
+    "UserConsentDisplayName": "Read all security playbook executions",
+    "Value": "AutomationPlaybooks.ReadExecutions.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "Allows the app to list security playbooks and read, create, update, and delete generated playbooks on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Read and write all security playbooks",
+    "Id": "2d15215e-efc2-4124-b375-19b99ba0addf",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to list security playbooks and read, create, update, and delete generated playbooks that you have access to.",
+    "UserConsentDisplayName": "Read and write all security playbooks",
+    "Value": "AutomationPlaybooks.ReadWrite.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "Allows the app to create and read all security playbook executions on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Create and read all security playbook executions",
+    "Id": "5fb5a676-bb4d-4456-b19b-ad7b8012ab6b",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to create and read security playbook executions that you have access to.",
+    "UserConsentDisplayName": "Create and read all security playbook executions",
+    "Value": "AutomationPlaybooks.ReadWriteExecutions.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "Allows the app to read all security automation rules, on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Read all security automation rules",
     "Id": "bca94595-72ec-4c72-9d5b-dd0161da49bb",
     "IsEnabled": true,
     "Origin": null,
     "Type": "Admin",
-    "UserConsentDescription": "Allows the app to read all security automation rules and runs that you have access to.",
-    "UserConsentDisplayName": "Read all security automation rules and runs",
+    "UserConsentDescription": "Allows the app to read all security automation rules that you have access to.",
+    "UserConsentDisplayName": "Read all security automation rules",
     "Value": "AutomationRules.Read.All",
     "AdditionalProperties": {}
   },
   {
-    "AdminConsentDescription": "Allows the app to read and write all security automation rules, and read their runs, on behalf of the signed-in user.",
+    "AdminConsentDescription": "Allows the app to read and write all security automation rules, on behalf of the signed-in user.",
     "AdminConsentDisplayName": "Read and write all security automation rules",
     "Id": "8319ce7f-47f7-4c79-b118-9690338f9356",
     "IsEnabled": true,
     "Origin": null,
     "Type": "Admin",
-    "UserConsentDescription": "Allows the app to read and write all security automation rules, and read their runs, that you have access to.",
+    "UserConsentDescription": "Allows the app to read and write all security automation rules that you have access to.",
     "UserConsentDisplayName": "Read and write all security automation rules",
     "Value": "AutomationRules.ReadWrite.All",
     "AdditionalProperties": {}
@@ -2112,25 +2184,25 @@
     "AdditionalProperties": {}
   },
   {
-    "AdminConsentDescription": "Allows the app to read identity-attributed Copilot cost management data for the organization on behalf of the signed-in user, including any named user's Copilot credit balance, per-user consumption rankings, and usage aggregated by security group. This exposes individual users' Copilot consumption and the identifiers of the security groups used to scope Copilot spending.",
+    "AdminConsentDescription": "Allows the app to read organizational Copilot cost data on behalf of the signed-in user: any named user's credit balance, per-user consumption rankings, usage by security group, and raw per-user consumption by service or activity session. This exposes users' consumption, group identifiers, native session identifiers when available, and first and last activity timestamps.",
     "AdminConsentDisplayName": "Read Copilot cost data for all users and groups",
     "Id": "d3f39420-6eec-4e63-98ba-b2866ef3ba99",
     "IsEnabled": true,
     "Origin": null,
     "Type": "Admin",
-    "UserConsentDescription": "Allows the app to read Copilot cost data attributed to individual users and security groups in your organization, on your behalf. This includes any named user's Copilot credit balance, per-user consumption rankings, and usage totalled by security group.",
+    "UserConsentDescription": "Allows the app to read Copilot cost data attributed to individual users and security groups in your organization, on your behalf. This includes any named user's credit balance, consumption rankings, usage totalled by security group, and raw usage grouped by service or activity session, including session identifiers when available and first and last activity timestamps.",
     "UserConsentDisplayName": "Read Copilot cost data for all users and groups",
     "Value": "CopilotCostManagement-UserData.Read.All",
     "AdditionalProperties": {}
   },
   {
-    "AdminConsentDescription": "Allows the app to read all organizational Copilot cost management data on behalf of the signed-in user, including any user's credit balance, per-user rankings and itemized usage, usage by security group, spending policies, their configuration and assignments, and the identities of policy creators, modifiers, and alert recipients. This is the broadest Copilot cost management read permission.",
+    "AdminConsentDescription": "Allows the app to read all Copilot cost data on behalf of the signed-in user: any user's credit balance, rankings, raw usage by service or activity session, native session identifiers when available, first and last activity timestamps, security-group usage, spending policies, configuration, assignments, and creator, modifier and alert-recipient identities. This is the broadest read permission.",
     "AdminConsentDisplayName": "Read all Copilot cost management data",
     "Id": "c0fcd4f8-e2a8-4162-892c-652d9bb651fd",
     "IsEnabled": true,
     "Origin": null,
     "Type": "Admin",
-    "UserConsentDescription": "Allows the app to read all of your organization's Copilot cost management data on your behalf. This includes data attributed to individual people: any named user's Copilot credit balance, per-user consumption rankings, itemized usage events, and usage totalled by security group, along with Copilot spending policies, who they apply to, and who receives their alerts.",
+    "UserConsentDescription": "Allows the app to read all your organization's Copilot cost data on your behalf: any user's credit balance, consumption rankings, raw usage by service or activity session, session identifiers when available, first and last activity timestamps, security-group usage, spending policies, who they apply to, and who receives their alerts.",
     "UserConsentDisplayName": "Read all Copilot cost management data",
     "Value": "CopilotCostManagement.Read.All",
     "AdditionalProperties": {}
@@ -3000,6 +3072,66 @@
     "AdditionalProperties": {}
   },
   {
+    "AdminConsentDescription": "Allows the app to read all governed Dynamic Access assignments and their lifecycle state in your organization for administrative inspection on behalf of the signed-in user. Access is tenant-wide, not limited to the signed-in user or an on-behalf-of target. Does not authorize changes or linked request content, and is not an inventory of all native grants.",
+    "AdminConsentDisplayName": "Read all Dynamic Access assignments in the tenant",
+    "Id": "985b2019-24a2-4f97-9911-727834ff32e2",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to read all governed Dynamic Access assignments and their lifecycle state in your organization for administrative inspection on your behalf. Access is tenant-wide, not limited to your assignments or an on-behalf-of target. Does not authorize changes or linked request content, and is not an inventory of all native grants.",
+    "UserConsentDisplayName": "Read all Dynamic Access assignments in the tenant",
+    "Value": "DynamicPermissionAssignments.Read.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "Allows the app to read all Dynamic Access requests in your organization for administrative inspection on behalf of the signed-in user. Includes assessment and approval history. Access is tenant-wide, not limited to the signed-in user or an on-behalf-of target. Does not allow approval decisions, other changes, or access to session conversations.",
+    "AdminConsentDisplayName": "Read all Dynamic Access requests in the tenant",
+    "Id": "61df72fa-8e06-441a-9a3d-338fa101451b",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to read all Dynamic Access requests in your organization for administrative inspection on your behalf. Includes assessment and approval history. Access is tenant-wide, not limited to your requests or an on-behalf-of target. Does not allow approval decisions, other changes, or access to session conversations.",
+    "UserConsentDisplayName": "Read all Dynamic Access requests in the tenant",
+    "Value": "DynamicPermissionRequests.Read.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "Allows the app to read dynamic permission detections and their remediation history in catalogs the signed-in user is authorized to access, on behalf of the signed-in user. Does not allow configuration changes, remediation execution, or access to orchestration sessions, requests, or assignments.",
+    "AdminConsentDisplayName": "Read dynamic permission detections and remediation history",
+    "Id": "babc7103-1786-4c22-8fba-491217f0f810",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to read dynamic permission detections and their remediation history in catalogs you are authorized to access. Does not allow configuration changes, remediation execution, or access to orchestration sessions, requests, or assignments.",
+    "UserConsentDisplayName": "Read dynamic permission detections and remediation history",
+    "Value": "DynamicPermissions.Read.DetectionAndRemediation",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "Allows the app to read all Dynamic Access sessions in your organization for administrative inspection on behalf of the signed-in user. Includes intent and clarification content. Access is tenant-wide, not limited to the signed-in user or an on-behalf-of target. Does not allow session creation, continuation, submission, or other changes.",
+    "AdminConsentDisplayName": "Read all Dynamic Access sessions in the tenant",
+    "Id": "efef163b-c894-49d6-82ee-071472782863",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to read all Dynamic Access sessions in your organization for administrative inspection on your behalf. Includes intent and clarification content. Access is tenant-wide, not limited to your sessions or an on-behalf-of target. Does not allow session creation, continuation, submission, or other changes.",
+    "UserConsentDisplayName": "Read all Dynamic Access sessions in the tenant",
+    "Value": "DynamicPermissionSessions.Read.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "Allows the app to create and manage Dynamic Access sessions, submit access requests, and read related requests and assignments for the signed-in user, including requests they are authorized to make on behalf of another target. Allows approval or denial only when the signed-in user is an authorized approver. Does not allow tenant-wide administrative reads or access to arbitrary targets.",
+    "AdminConsentDisplayName": "Manage your Dynamic Access journeys",
+    "Id": "68f8f0ef-0f3b-43ab-b937-b9dbafd6e98d",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "User",
+    "UserConsentDescription": "Allows the app to create and manage your Dynamic Access sessions, submit your access requests, and read your related requests and assignments, including requests you are authorized to make on behalf of another target. Allows approval or denial only for requests you are authorized to decide. Does not allow tenant-wide administrative reads or access to arbitrary targets.",
+    "UserConsentDisplayName": "Manage your Dynamic Access journeys",
+    "Value": "DynamicPermissionSubjectAccess.ReadWrite",
+    "AdditionalProperties": {}
+  },
+  {
     "AdminConsentDescription": "Allows the app to have the same access to mailboxes as the signed-in user via Exchange ActiveSync.",
     "AdminConsentDisplayName": "Access mailboxes via Exchange ActiveSync",
     "Id": "ff91d191-45a0-43fd-b837-bd682c4a0b0f",
@@ -3600,38 +3732,38 @@
     "AdditionalProperties": {}
   },
   {
-    "AdminConsentDescription": "Allows the application to manage file storage container types on behalf of the signed in user. The user must be a SharePoint Embedded Admin or Global Admin.",
-    "AdminConsentDisplayName": "Manage file storage container types on behalf of the signed in user",
+    "AdminConsentDescription": "Allows the app to create, read, update, and delete file storage container types on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Manage file storage container types",
     "Id": "8e6ec84c-5fcd-4cc7-ac8a-2296efc0ed9b",
     "IsEnabled": true,
     "Origin": null,
     "Type": "User",
-    "UserConsentDescription": "Allows the app to access a subset of storage container types on your behalf. You must be a SharePoint Embedded Admin or Global Admin.",
-    "UserConsentDisplayName": "Manage file storage container types on your behalf",
+    "UserConsentDescription": "Allows the app to create, read, update, and delete file storage container types on your behalf.",
+    "UserConsentDisplayName": "Manage file storage container types",
     "Value": "FileStorageContainerType.Manage.All",
     "AdditionalProperties": {}
   },
   {
-    "AdminConsentDescription": "Allows the application to manage file storage container type registrations on behalf of the signed in user. The user must be a SharePoint Embedded Admin or Global Admin.",
-    "AdminConsentDisplayName": "Manage file storage container type registrations on behalf of the signed in user",
+    "AdminConsentDescription": "Allows the application to manage file storage container type registrations on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Manage file storage container type registrations",
     "Id": "c319a7df-930e-44c0-a43b-7e5e9c7f4f24",
     "IsEnabled": true,
     "Origin": null,
     "Type": "User",
-    "UserConsentDescription": "Allows the app to access a subset of storage container type registrations on your behalf. You must be a SharePoint Embedded Admin or Global Admin.",
-    "UserConsentDisplayName": "Manage file storage container type registrations on your behalf",
+    "UserConsentDescription": "Allows the app to manage file storage container type registrations on your behalf.",
+    "UserConsentDisplayName": "Manage file storage container type registrations",
     "Value": "FileStorageContainerTypeReg.Manage.All",
     "AdditionalProperties": {}
   },
   {
-    "AdminConsentDescription": "Allows the application to manage selected file storage container type registrations on behalf of the signed in user. The user must be a SharePoint Embedded Admin or Global Admin.",
-    "AdminConsentDisplayName": "Access selected file storage container type registrations.",
+    "AdminConsentDescription": "Allows the application to manage selected file storage container type registrations on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Manage selected file storage container type registrations",
     "Id": "d1e4f63a-1569-475c-b9b2-bdc140405e38",
     "IsEnabled": true,
     "Origin": null,
     "Type": "User",
-    "UserConsentDescription": "Allows the application to manage selected file storage container type registrations on your behalf. You must be a SharePoint Embedded Admin or Global Admin.",
-    "UserConsentDisplayName": "Access selected file storage container type registrations.",
+    "UserConsentDescription": "Allows the application to manage selected file storage container type registrations on your behalf.",
+    "UserConsentDisplayName": "Manage selected file storage container type registrations",
     "Value": "FileStorageContainerTypeReg.Selected",
     "AdditionalProperties": {}
   },
@@ -4574,6 +4706,18 @@
   {
     "AdminConsentDescription": "Allows the app to read identity lifecycle policies for external guests on behalf of the signed-in user.",
     "AdminConsentDisplayName": "Read identity lifecycle policies for external guests",
+    "Id": "d6929e72-6778-4052-a077-554d7bd7321a",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to read identity lifecycle policies for external guests on your behalf.",
+    "UserConsentDisplayName": "Read identity lifecycle policies for external guests",
+    "Value": "LifecyclePolicies-Guests.Read",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "Allows the app to read identity lifecycle policies for external guests on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Read identity lifecycle policies for external guests",
     "Id": "1bbb7916-b98a-449f-8ee4-c68bfcba5724",
     "IsEnabled": true,
     "Origin": null,
@@ -4581,6 +4725,18 @@
     "UserConsentDescription": "Allows the app to read identity lifecycle policies for external guests on your behalf.",
     "UserConsentDisplayName": "Read identity lifecycle policies for external guests",
     "Value": "LifecyclePolicies-Guests.Read.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "Allows the app to create, update, and delete identity lifecycle policies for external guests on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Read and write identity lifecycle policies for external guests",
+    "Id": "568a8e56-b623-4739-8c75-c8c68a79a105",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to create, update, and delete identity lifecycle policies for external guests on your behalf.",
+    "UserConsentDisplayName": "Read and write identity lifecycle policies for external guests",
+    "Value": "LifecyclePolicies-Guests.ReadWrite",
     "AdditionalProperties": {}
   },
   {
@@ -5808,18 +5964,6 @@
     "AdditionalProperties": {}
   },
   {
-    "AdminConsentDescription": "Allows the app to read your organization's feature toggle policy on behalf of the signed-in user.",
-    "AdminConsentDisplayName": "Read your feature toggle policy",
-    "Id": "7507098b-7bae-49d4-9d50-5993a7ad2987",
-    "IsEnabled": true,
-    "Origin": null,
-    "Type": "Admin",
-    "UserConsentDescription": "Allows the app to read your organization's feature toggle policy on your behalf.",
-    "UserConsentDisplayName": "Read your feature toggle policy",
-    "Value": "Policy.Read.AuthFeatureToggle",
-    "AdditionalProperties": {}
-  },
-  {
     "AdminConsentDescription": "Allows the app to read the authentication method policies, on behalf of the signed-in user. ",
     "AdminConsentDisplayName": "Read authentication method policies",
     "Id": "a6ff13ac-1851-4993-8ca9-a671d70de2d5",
@@ -5829,6 +5973,18 @@
     "UserConsentDescription": "Allows the app to read the authentication method policies for your tenant, on your behalf.",
     "UserConsentDisplayName": "Read your authentication method policies ",
     "Value": "Policy.Read.AuthenticationMethod",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "Allows the app to read your organization's feature toggle policy on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Read your feature toggle policy",
+    "Id": "7507098b-7bae-49d4-9d50-5993a7ad2987",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to read your organization's feature toggle policy on your behalf.",
+    "UserConsentDisplayName": "Read your feature toggle policy",
+    "Value": "Policy.Read.AuthFeatureToggle",
     "AdditionalProperties": {}
   },
   {
@@ -5952,18 +6108,6 @@
     "AdditionalProperties": {}
   },
   {
-    "AdminConsentDescription": "Allows the app to read and update your organization's feature toggle policy on behalf of the signed-in user.",
-    "AdminConsentDisplayName": "Read and write your feature toggle policy",
-    "Id": "c0b02b42-c585-4b44-af20-171be09a05a7",
-    "IsEnabled": true,
-    "Origin": null,
-    "Type": "Admin",
-    "UserConsentDescription": "Allows the app to read and update your organization's feature toggle policy on your behalf.",
-    "UserConsentDisplayName": "Read and write your feature toggle policy",
-    "Value": "Policy.ReadWrite.AuthFeatureToggle",
-    "AdditionalProperties": {}
-  },
-  {
     "AdminConsentDescription": "Allows the app to read and write the authentication flow policies, on behalf of the signed-in user.",
     "AdminConsentDisplayName": "Read and write authentication flow policies",
     "Id": "edb72de9-4252-4d03-a925-451deef99db7",
@@ -5985,6 +6129,18 @@
     "UserConsentDescription": "Allows the app to read and write the authentication method policies for your tenant, on your behalf.",
     "UserConsentDisplayName": "Read and write your authentication method policies ",
     "Value": "Policy.ReadWrite.AuthenticationMethod",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "Allows the app to read and update your organization's feature toggle policy on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Read and write your feature toggle policy",
+    "Id": "c0b02b42-c585-4b44-af20-171be09a05a7",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to read and update your organization's feature toggle policy on your behalf.",
+    "UserConsentDisplayName": "Read and write your feature toggle policy",
+    "Value": "Policy.ReadWrite.AuthFeatureToggle",
     "AdditionalProperties": {}
   },
   {
@@ -7053,6 +7209,18 @@
     "UserConsentDescription": "Allows the app to evaluate resource policies, on your behalf.",
     "UserConsentDisplayName": "Evaluate resource policies",
     "Value": "ResourcePolicyEvaluation.Read.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "Allows the app to read and query Entra Resource Policy evaluation audit events for your organization, on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Read resource policy evaluation events",
+    "Id": "df7ed80a-08e9-4d9a-912d-e610e98fea4f",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to read and query Entra Resource Policy evaluation audit events for your organization, on your behalf.",
+    "UserConsentDisplayName": "Read resource policy evaluation events",
+    "Value": "ResourcePolicyEvaluationEvent.Read.All",
     "AdditionalProperties": {}
   },
   {
@@ -9228,14 +9396,14 @@
     "AdditionalProperties": {}
   },
   {
-    "AdminConsentDescription": "Allows the app to run hunting queries and read saved hunting queries, on behalf of the signed-in user.",
-    "AdminConsentDisplayName": "Run hunting queries and read saved hunting queries",
+    "AdminConsentDescription": "Allows the app to run hunting queries and read hunting schema tables, saved hunting queries, and built-in and saved hunting functions, on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Run hunting queries and read schemas, saved queries, and functions",
     "Id": "b152eca8-ea73-4a48-8c98-1a6742673d99",
     "IsEnabled": true,
     "Origin": null,
     "Type": "Admin",
-    "UserConsentDescription": "Allows the app to run hunting queries that you can execute and read saved hunting queries that you can access.",
-    "UserConsentDisplayName": "Run hunting queries and read saved hunting queries",
+    "UserConsentDescription": "Allows the app to run hunting queries and read hunting schema tables, saved hunting queries, and built-in and saved hunting functions that you can access.",
+    "UserConsentDisplayName": "Run hunting queries and read schemas, saved queries, and functions",
     "Value": "ThreatHunting.Read.All",
     "AdditionalProperties": {}
   },
