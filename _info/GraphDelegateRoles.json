@@ -756,6 +756,42 @@
     "AdditionalProperties": {}
   },
   {
+    "AdminConsentDescription": "Allows the app to create new registrations for applications on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Register new applications",
+    "Id": "b6401655-48ed-42aa-a4a5-298795b1e984",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to create new registrations for applications on your behalf.",
+    "UserConsentDisplayName": "Register new applications",
+    "Value": "AppRegistration.Create",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "Allows the app to soft delete and restore application objects on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Delete and restore applications",
+    "Id": "6699c00e-72be-45bd-8364-c1daf7c4c7c6",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to soft delete and restore application objects on your behalf.",
+    "UserConsentDisplayName": "Delete and restore applications",
+    "Value": "AppRegistration.DeleteRestore.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "Allows the app to enable or disable application registrations on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Enable and disable application registrations",
+    "Id": "b346ff09-39e5-4aa9-8c00-39af28c8f29e",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to enable or disable application registrations on your behalf.",
+    "UserConsentDisplayName": "Enable and disable application registrations",
+    "Value": "AppRegistration.EnableDisable.All",
+    "AdditionalProperties": {}
+  },
+  {
     "AdminConsentDescription": "Allows the app to manage permission grants for application permissions to any API (including Microsoft Graph) and application assignments for any app, on behalf of the signed-in user.",
     "AdminConsentDisplayName": "Manage app permission grants and app role assignments",
     "Id": "84bccea3-f856-4a8a-967b-dbe0a3d53a64",
@@ -3117,6 +3153,30 @@
     "UserConsentDescription": "Allows the app to read all Dynamic Access sessions in your organization for administrative inspection on your behalf. Includes intent and clarification content. Access is tenant-wide, not limited to your sessions or an on-behalf-of target. Does not allow session creation, continuation, submission, or other changes.",
     "UserConsentDisplayName": "Read all Dynamic Access sessions in the tenant",
     "Value": "DynamicPermissionSessions.Read.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "Allows the app to read tenant-wide Dynamic Permissions resource eligibility settings on behalf of the signed-in user. The signed-in user must be a Global Administrator or Identity Governance Administrator. Does not allow changes or grant access to resources.",
+    "AdminConsentDisplayName": "Read tenant-wide Dynamic Permissions settings",
+    "Id": "82b994dd-acd9-4e27-8daf-edac08c11b11",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to read tenant-wide Dynamic Permissions resource eligibility settings on your behalf. You must be a Global Administrator or Identity Governance Administrator. Does not allow changes or grant access to resources.",
+    "UserConsentDisplayName": "Read tenant-wide Dynamic Permissions settings",
+    "Value": "DynamicPermissionSettings.Read.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "Allows the app to read and update tenant-wide Dynamic Permissions resource eligibility settings on behalf of the signed-in user. The signed-in user must be a Global Administrator or Identity Governance Administrator. Does not grant access to resources, register native resource providers, or bypass authorization policies.",
+    "AdminConsentDisplayName": "Read and write tenant-wide Dynamic Permissions settings",
+    "Id": "48740fac-edb3-4167-a955-897fa505fe40",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to read and update tenant-wide Dynamic Permissions resource eligibility settings on your behalf. You must be a Global Administrator or Identity Governance Administrator. Does not grant access to resources, register native resource providers, or bypass authorization policies.",
+    "UserConsentDisplayName": "Read and write tenant-wide Dynamic Permissions settings",
+    "Value": "DynamicPermissionSettings.ReadWrite.All",
     "AdditionalProperties": {}
   },
   {
@@ -8088,6 +8148,18 @@
     "AdditionalProperties": {}
   },
   {
+    "AdminConsentDescription": "Allows the app to soft delete and restore service principals on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Delete and restore service principals",
+    "Id": "bae3567d-aa12-4b7c-9aa8-b4c5966e2502",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to soft delete and restore service principals on your behalf.",
+    "UserConsentDisplayName": "Delete and restore service principals",
+    "Value": "ServicePrincipal.DeleteRestore.All",
+    "AdditionalProperties": {}
+  },
+  {
     "AdminConsentDescription": "Allows the app to read service principal endpoints",
     "AdminConsentDisplayName": "Read service principal endpoints",
     "Id": "9f9ce928-e038-4e3b-8faf-7b59049a8ddc",
@@ -9408,14 +9480,14 @@
     "AdditionalProperties": {}
   },
   {
-    "AdminConsentDescription": "Allows the app to run hunting queries and to read and write hunting functions, on behalf of the signed-in user.",
-    "AdminConsentDisplayName": "Run hunting queries and manage hunting functions",
+    "AdminConsentDescription": "Allows the app to run hunting queries, read, create, update, and delete the signed-in user's private and the organization's shared Defender saved hunting queries, and read and write hunting functions, on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Run queries and manage saved queries and functions",
     "Id": "a2e55068-32fd-4091-a37c-120338337abd",
     "IsEnabled": true,
     "Origin": null,
     "Type": "Admin",
-    "UserConsentDescription": "Allows the app to run hunting queries and to read and write hunting functions on your behalf.",
-    "UserConsentDisplayName": "Run hunting queries and manage hunting functions",
+    "UserConsentDescription": "Allows the app to run hunting queries, read, create, update, and delete your private and the organization's shared Defender saved hunting queries, and read and write hunting functions on your behalf.",
+    "UserConsentDisplayName": "Run queries and manage saved queries and functions",
     "Value": "ThreatHunting.ReadWrite.All",
     "AdditionalProperties": {}
   },

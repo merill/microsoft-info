@@ -747,6 +747,42 @@
     "AllowedMemberTypes": [
       "Application"
     ],
+    "Description": "Allows the app to create new registrations for applications without a signed-in user.",
+    "DisplayName": "Register new applications",
+    "Id": "080b5a9f-6dee-4e28-963e-5f258cc23d1d",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "AppRegistration.Create",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
+    "Description": "Allows the app to soft delete and restore application objects without a signed-in user.",
+    "DisplayName": "Delete and restore applications",
+    "Id": "b8eb98ef-e333-4e3a-8fca-011c4648cea6",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "AppRegistration.DeleteRestore.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
+    "Description": "Allows the app to enable or disable applications without a signed-in user.",
+    "DisplayName": "Enable and disable applications",
+    "Id": "0618d785-fdf6-4c3d-b6ab-6023546d8a44",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "AppRegistration.EnableDisable.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
     "Description": "Allows the app to manage permission grants for application permissions to any API (including Microsoft Graph) and application assignments for any app, without a signed-in user.",
     "DisplayName": "Manage app permission grants and app role assignments",
     "Id": "06b708a9-e830-4db3-a914-8e69da51d44f",
@@ -3003,12 +3039,72 @@
     "AllowedMemberTypes": [
       "Application"
     ],
+    "Description": "Allows the app to read all governed Dynamic Access assignments and their lifecycle state in your organization for administrative inspection without a signed-in user. Does not authorize changes or linked request content, and is not an inventory of all native grants.",
+    "DisplayName": "Read all Dynamic Access assignments in the tenant",
+    "Id": "009809bc-2167-41d8-8c9d-17c0823c363f",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "DynamicPermissionAssignments.Read.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
+    "Description": "Allows the app to read all Dynamic Access requests in your organization for administrative inspection without a signed-in user. Includes assessment and approval history. Does not allow approval decisions, other changes, or access to session conversations.",
+    "DisplayName": "Read all Dynamic Access requests in the tenant",
+    "Id": "f6553d0b-5d3e-4772-a288-45682f5c59d4",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "DynamicPermissionRequests.Read.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
     "Description": "Allows the app to read dynamic permission detections and their remediation history across all catalogs in the organization, without a signed-in user. Does not allow configuration changes, remediation execution, or access to orchestration sessions, requests, or assignments.",
     "DisplayName": "Read all dynamic permission detections and remediation history",
     "Id": "3d67268e-b577-45f4-8feb-347a5ca24a37",
     "IsEnabled": true,
     "Origin": "Application",
     "Value": "DynamicPermissions.Read.DetectionAndRemediation",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
+    "Description": "Allows the app to read all Dynamic Access sessions in your organization for administrative inspection without a signed-in user. Includes intent and clarification content. Does not allow session creation, continuation, submission, or other changes.",
+    "DisplayName": "Read all Dynamic Access sessions in the tenant",
+    "Id": "174b773e-ed63-4e09-b048-b5699d78b84b",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "DynamicPermissionSessions.Read.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
+    "Description": "Allows the app to read tenant-wide Dynamic Permissions resource eligibility settings without a signed-in user. Does not allow changes or grant access to resources.",
+    "DisplayName": "Read tenant-wide Dynamic Permissions settings",
+    "Id": "aaf8720f-b808-448b-bc0a-741b5034aa08",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "DynamicPermissionSettings.Read.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
+    "Description": "Allows the app to read and update tenant-wide Dynamic Permissions resource eligibility settings without a signed-in user. Does not grant access to resources, register native resource providers, or bypass authorization policies.",
+    "DisplayName": "Read and write tenant-wide Dynamic Permissions settings",
+    "Id": "02ad201a-95a5-4296-86c7-2320d8356785",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "DynamicPermissionSettings.ReadWrite.All",
     "AdditionalProperties": {}
   },
   {
@@ -7335,6 +7431,18 @@
     "AllowedMemberTypes": [
       "Application"
     ],
+    "Description": "Allows the app to soft delete and restore service principals without a signed-in user.",
+    "DisplayName": "Delete and restore service principals",
+    "Id": "e842f9b2-a5da-4f6f-a654-ebecbec6a4cd",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "ServicePrincipal.DeleteRestore.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
     "Description": "Allows the app to read service principal endpoints",
     "DisplayName": "Read service principal endpoints",
     "Id": "5256681e-b7f6-40c0-8447-2d9db68797a0",
@@ -8583,8 +8691,8 @@
     "AllowedMemberTypes": [
       "Application"
     ],
-    "Description": "Allows the app to run hunting queries and to read and write shared hunting functions, without a signed-in user.",
-    "DisplayName": "Run hunting queries and manage shared hunting functions",
+    "Description": "Allows the app to run hunting queries, read, create, update, and delete the organization's shared Defender saved hunting queries, and read and write shared hunting functions, without a signed-in user.",
+    "DisplayName": "Run hunting queries and manage shared saved queries and functions",
     "Id": "6e251752-0d87-4158-b87b-b60e768fa657",
     "IsEnabled": true,
     "Origin": "Application",
