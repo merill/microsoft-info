@@ -3552,6 +3552,12 @@
     "Source": "Graph"
   },
   {
+    "AppId": "61679b64-fdea-417b-8f2b-f5cd44307c31",
+    "AppDisplayName": "Partner Authorization",
+    "AppOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a",
+    "Source": "Graph"
+  },
+  {
     "AppId": "cb250467-fc8f-4c42-8349-9ff9e9a17b02",
     "AppDisplayName": "Deprecated - CAS API Security RP Dev",
     "AppOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a",
