@@ -588,6 +588,18 @@
     "AdditionalProperties": {}
   },
   {
+    "AdminConsentDescription": "Allows the app to create AI teammates and read lifecycle operation status for selected AI teammates the signed-in user can access, on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Manage creation and lifecycle operations of selected AI teammates",
+    "Id": "ce7ca1e9-ddc9-4606-8872-1125dabc593e",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to create AI teammates and read lifecycle operation status for selected AI teammates you can access, on your behalf.",
+    "UserConsentDisplayName": "Manage creation and lifecycle operations of selected AI teammates",
+    "Value": "AiTeammate.ManageSelected",
+    "AdditionalProperties": {}
+  },
+  {
     "AdminConsentDescription": "Allows the app to read the signed-in user's activity statistics, such as how much time the user has spent on emails, in meetings, or in chat sessions.",
     "AdminConsentDisplayName": "Read user activity statistics",
     "Id": "e03cf23f-8056-446a-8994-7d93dfc8b50e",
@@ -2238,7 +2250,7 @@
     "IsEnabled": true,
     "Origin": null,
     "Type": "Admin",
-    "UserConsentDescription": "Allows the app to read all your organization's Copilot cost data on your behalf: any user's credit balance, consumption rankings, raw usage by service or activity session, session identifiers when available, first and last activity timestamps, security-group usage, spending policies, who they apply to, and who receives their alerts.",
+    "UserConsentDescription": "Allows the app to read all your organization's Copilot cost data on your behalf: any user's credit balance, consumption rankings, raw usage by service or activity session, session identifiers when available, first and last activity timestamps, security-group usage, spending policies, model templates, who policies apply to, and who receives their alerts.",
     "UserConsentDisplayName": "Read all Copilot cost management data",
     "Value": "CopilotCostManagement.Read.All",
     "AdditionalProperties": {}
@@ -2313,6 +2325,18 @@
     "UserConsentDescription": "Allows the app to read and write organization-wide copilot limited mode setting on your behalf.",
     "UserConsentDisplayName": "Read and write organization-wide copilot limited mode setting",
     "Value": "CopilotSettings-LimitedMode.ReadWrite",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "Allows the app to read and write identity-verification provenance (Chain of Trust) on user credentials on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Read and write credential provenance",
+    "Id": "ac2b85ca-15ec-4c9e-8394-dcef92d78a5d",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to read and write identity-verification provenance on user credentials on your behalf.",
+    "UserConsentDisplayName": "Read and write credential provenance",
+    "Value": "CredentialProvenance.ReadWrite.All",
     "AdditionalProperties": {}
   },
   {
@@ -4320,6 +4344,42 @@
     "AdditionalProperties": {}
   },
   {
+    "AdminConsentDescription": "Allows the app to read the signed-in user's identity verification status on their behalf.",
+    "AdminConsentDisplayName": "Read your identity verification status",
+    "Id": "1a7a9f37-571e-4ae4-89f0-b7ab88b0c41c",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "User",
+    "UserConsentDescription": "Allows the app to read your identity verification status on your behalf.",
+    "UserConsentDisplayName": "Read your identity verification status",
+    "Value": "IdentityVerification.Read",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "Allows the app to read identity verification status and verification events for users in your organization on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Read identity verification status",
+    "Id": "4e60629d-9e61-4231-bad2-65a4ca5c916b",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to read identity verification status and verification events for users in your organization on your behalf.",
+    "UserConsentDisplayName": "Read identity verification status",
+    "Value": "IdentityVerification.Read.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "Allows the app to read and update identity verification status and verification events for users in your organization on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Read and write identity verification status",
+    "Id": "b5200931-a7d5-49f6-a10a-0e1308ad01d2",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to read and update identity verification status and verification events for users in your organization on your behalf.",
+    "UserConsentDisplayName": "Read and write identity verification status",
+    "Value": "IdentityVerification.ReadWrite.All",
+    "AdditionalProperties": {}
+  },
+  {
     "AdminConsentDescription": "Allows the app to have the same access to mailboxes as the signed-in user via IMAP protocol.",
     "AdminConsentDisplayName": "Read and write access to mailboxes via IMAP.",
     "Id": "652390e4-393a-48de-9484-05f9b1212954",
@@ -6108,6 +6168,18 @@
     "AdditionalProperties": {}
   },
   {
+    "AdminConsentDescription": "Allows the application to read the organization's password management policy on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Read your organization's password management policy",
+    "Id": "66af3171-7391-463d-a19f-37465be46f4c",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the application to read the organization's password management policy on your behalf.",
+    "UserConsentDisplayName": "Read your organization's password management policy",
+    "Value": "Policy.Read.PasswordManagement",
+    "AdditionalProperties": {}
+  },
+  {
     "AdminConsentDescription": "Allows the app to read policies related to consent and permission grants for applications, on behalf of the signed-in user.",
     "AdminConsentDisplayName": "Read consent and permission grant policies",
     "Id": "414de6ea-2d92-462f-b120-6e2a809a6d01",
@@ -6345,6 +6417,18 @@
     "UserConsentDescription": "Allows the app to read and write your organization's mobility management policies on your behalf.  For example, a mobility management policy can set the enrollment scope for a given mobility management application.",
     "UserConsentDisplayName": "Read and write your organization's mobility management policies",
     "Value": "Policy.ReadWrite.MobilityManagement",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "Allows the application to read and update the organization's password management policy on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Read and write your organization's password management policy",
+    "Id": "979045ce-25b9-49db-850c-43f63d282a44",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the application to read and update the organization's password management policy on your behalf.",
+    "UserConsentDisplayName": "Read and write your organization's password management policy",
+    "Value": "Policy.ReadWrite.PasswordManagement",
     "AdditionalProperties": {}
   },
   {
