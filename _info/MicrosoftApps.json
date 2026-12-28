@@ -1578,6 +1578,12 @@
     "Source": "Graph"
   },
   {
+    "AppId": "9b975845-388f-4429-889e-eab1ef63949c",
+    "AppDisplayName": "Agent365Observability",
+    "AppOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a",
+    "Source": "Graph"
+  },
+  {
     "AppId": "00000014-0000-0000-c000-000000000000",
     "AppDisplayName": "Microsoft.Azure.SyncFabric",
     "AppOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a",

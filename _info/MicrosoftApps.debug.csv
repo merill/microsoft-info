@@ -262,6 +262,7 @@
 "e935b4a5-8968-416d-8414-caed51c782a9","MicrosoftGuestConfiguration","f8cdef31-a31e-4b4a-93e4-5f571e91255a","Graph"
 "bf26f092-3426-4a99-abfb-97dad74e661a","Azure AD Identity Governance","f8cdef31-a31e-4b4a-93e4-5f571e91255a","Graph"
 "b8340c3b-9267-498f-b21a-15d5547fd85e","Hyper-V Recovery Manager","f8cdef31-a31e-4b4a-93e4-5f571e91255a","Graph"
+"9b975845-388f-4429-889e-eab1ef63949c","Agent365Observability","f8cdef31-a31e-4b4a-93e4-5f571e91255a","Graph"
 "00000014-0000-0000-c000-000000000000","Microsoft.Azure.SyncFabric","f8cdef31-a31e-4b4a-93e4-5f571e91255a","Graph"
 "00000003-0000-0000-c000-000000000000","Microsoft Graph","f8cdef31-a31e-4b4a-93e4-5f571e91255a","Graph"
 "db040338-7cb4-44df-a22b-785bde7ce0e2","RPA - Machine Management Relay Service - Application","f8cdef31-a31e-4b4a-93e4-5f571e91255a","Graph"
