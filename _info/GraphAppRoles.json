@@ -2295,6 +2295,18 @@
     "AllowedMemberTypes": [
       "Application"
     ],
+    "Description": "Allows the app to read and write identity-verification provenance (Chain of Trust) on user credentials without a signed-in user.",
+    "DisplayName": "Read and write all credential provenance",
+    "Id": "5b1d22d5-cbeb-445b-9131-ed913637fc52",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "CredentialProvenance.ReadWrite.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
     "Description": "Allows the app to read your tenant's all cross tenant content migration job details without a signed-in user.",
     "DisplayName": "Read all cross tenant content migration job details",
     "Id": "0ef71a66-690d-439b-96ef-41705a240606",
@@ -4107,6 +4119,30 @@
     "AllowedMemberTypes": [
       "Application"
     ],
+    "Description": "Allows the app to read identity verification status and verification events for all users in your organization without a signed-in user.",
+    "DisplayName": "Read identity verification status",
+    "Id": "7a49f33e-03b5-4057-8880-d584615272b4",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "IdentityVerification.Read.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
+    "Description": "Allows the app to read and update identity verification status and verification events for all users in your organization without a signed-in user.",
+    "DisplayName": "Read and write identity verification status",
+    "Id": "f8156ad0-2dfb-423c-80bc-1faa9e353464",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "IdentityVerification.ReadWrite.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
     "Description": "Allows the app to read data connectors without a signed-in user.",
     "DisplayName": "View data connector definitions",
     "Id": "7ab52c2f-a2ee-4d98-9ebc-725e3934aae2",
@@ -5643,6 +5679,18 @@
     "AllowedMemberTypes": [
       "Application"
     ],
+    "Description": "Allows the application to read the organization's password management policy without a signed-in user.",
+    "DisplayName": "Read your organization's password management policy",
+    "Id": "1fe2dcde-7d57-48c4-abb4-2024c8318b49",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "Policy.Read.PasswordManagement",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
     "Description": "Allows the app to read policies related to consent and permission grants for applications, without a signed-in user.",
     "DisplayName": "Read consent and permission grant policies",
     "Id": "9e640839-a198-48fb-8b9a-013fd6f6cbcd",
@@ -5865,6 +5913,18 @@
     "IsEnabled": true,
     "Origin": "Application",
     "Value": "Policy.ReadWrite.IdentityProtection",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
+    "Description": "Allows the application to read and update the organization's password management policy without a signed-in user.",
+    "DisplayName": "Read and write your organization's password management policy",
+    "Id": "12a20b21-a3b9-4d98-8402-ceb45cb0f4b5",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "Policy.ReadWrite.PasswordManagement",
     "AdditionalProperties": {}
   },
   {

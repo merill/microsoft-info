@@ -1614,6 +1614,12 @@
     "Source": "Graph"
   },
   {
+    "AppId": "66fa38d6-2d22-4532-b064-a0b0e39656f8",
+    "AppDisplayName": "Intune Update Service",
+    "AppOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a",
+    "Source": "Graph"
+  },
+  {
     "AppId": "abc63b55-0325-4305-9e1e-3463b182a6dc",
     "AppDisplayName": "TenantSearchProcessors",
     "AppOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a",
@@ -1892,6 +1898,12 @@
   {
     "AppId": "6a8b4b39-c021-437c-b060-5a14a3fd65f3",
     "AppDisplayName": "Verifiable Credentials Service Admin",
+    "AppOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a",
+    "Source": "Graph"
+  },
+  {
+    "AppId": "5011132f-12d7-4327-bf50-7c522b0144dd",
+    "AppDisplayName": "MDA AppG DCS",
     "AppOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a",
     "Source": "Graph"
   },
